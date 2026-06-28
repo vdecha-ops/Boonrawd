@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOTI MobiControl — Data Usage Dashboard</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <!-- LOGIN -->
+  <div id="login" class="card">
+    <h1>SOTI MobiControl Login</h1>
+    <div class="sub">Enter your MobiControl admin credentials. They're sent to the backend only to request an access token and are never stored in the browser.</div>
+    <div class="pill" style="margin-top:8px;">Server: https://a0031530.mobicontrol.cloud</div>
+    <div class="row" style="margin-top:14px;">
+      <div><label>Username</label><input id="user" autocomplete="off"></div>
+      <div><label>Password</label><input id="pass" type="password" autocomplete="off"></div>
+    </div>
+    <button id="loginBtn">Sign in</button>
+    <div id="loginErr" class="err hidden"></div>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div id="dash" class="hidden">
+    <div class="card">
+      <div class="topbar">
+        <div><h1>Data Usage Dashboard</h1><div class="sub">Top applications by data consumption</div></div>
+        <button class="ghost" id="logoutBtn" style="margin-top:0;">Log out</button>
+      </div>
+      <div class="row" style="margin-top:14px;">
+        <div><label>From</label><input id="from" type="date"></div>
+        <div><label>To</label><input id="to" type="date"></div>
+        <div><label>Show top</label>
+          <select id="topN"><option>5</option><option selected>10</option><option>20</option></select>
+        </div>
+      </div>
+      <button id="refreshBtn">Load fresh data</button>
+      <div id="dashErr" class="err hidden"></div>
+    </div>
+
+    <div id="appView" class="card">
+      <h1 style="font-size:17px;">Top Apps</h1>
+      <canvas id="appChart" style="margin:16px 0;max-height:280px;"></canvas>
+      <table id="appTable"><thead><tr><th>#</th><th>Application</th><th>Total</th><th>Wi-Fi</th><th>Cellular</th></tr></thead><tbody></tbody></table>
+      <div class="muted" style="margin-top:10px;">Click a row to see which devices/users consumed that app.</div>
+    </div>
+
+    <div id="drillView" class="card hidden">
+      <span class="back" id="backBtn">← Back to apps</span>
+      <h1 style="font-size:17px;">Devices using <span id="drillApp" style="color:#38bdf8;"></span></h1>
+      <table id="drillTable"><thead><tr><th>Device / User</th><th class="net-wifi">Wi-Fi</th><th class="net-cell">Cellular</th><th>Total</th></tr></thead><tbody></tbody></table>
+    </div>
+  </div>
+</div>
+
+<script src="static/app.js"></script>
+</body>
+</html>

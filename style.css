@@ -1,0 +1,25 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#0f172a;color:#e2e8f0;}
+.wrap{max-width:1100px;margin:0 auto;padding:24px;}
+h1{font-size:22px;color:#f1f5f9;}
+.sub{color:#64748b;font-size:13px;margin-top:4px;}
+.card{background:#1e293b;border:1px solid #334155;border-radius:14px;padding:22px;margin-bottom:20px;}
+label{display:block;font-size:13px;color:#94a3b8;margin:12px 0 6px;}
+input,select{width:100%;background:#0f172a;border:1px solid #334155;border-radius:8px;padding:10px 12px;color:#e2e8f0;font-size:14px;}
+.row{display:flex;gap:14px;flex-wrap:wrap;}
+.row>div{flex:1;min-width:180px;}
+button{background:#38bdf8;color:#0f172a;border:none;border-radius:8px;padding:11px 20px;font-size:14px;font-weight:600;cursor:pointer;margin-top:16px;}
+button:hover{background:#0ea5e9;}
+button.ghost{background:#334155;color:#e2e8f0;}
+.hidden{display:none;}
+table{width:100%;border-collapse:collapse;margin-top:8px;}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #334155;font-size:14px;}
+th{color:#94a3b8;font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.5px;}
+tr.app-row{cursor:pointer;}
+tr.app-row:hover{background:#243044;}
+.err{color:#f87171;font-size:13px;margin-top:12px;}
+.muted{color:#64748b;font-size:13px;}
+.net-wifi{color:#38bdf8;}.net-cell{color:#fbbf24;}
+.topbar{display:flex;justify-content:space-between;align-items:center;}
+.pill{font-family:monospace;font-size:12px;color:#64748b;}
+.back{font-size:13px;color:#38bdf8;cursor:pointer;margin-bottom:10px;display:inline-block;}
